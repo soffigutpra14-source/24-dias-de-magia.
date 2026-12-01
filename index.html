@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f35">
+
+  <title>24 Días de Magia | Navidad 2026</title>
+
+  <meta name="description"
+    content="Una Navidad llena de recuerdos, cariño y pequeñas sorpresas.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/styles.css">
+
+</head>
+
+<body>
+
+  <div class="snow" aria-hidden="true"></div>
+
+  <header class="topbar">
+
+    <a class="brand" href="#">
+      <span class="brand-icon">✦</span>
+      24 Días de Magia
+    </a>
+
+    <span class="year-label">NAVIDAD 2026</span>
+
+  </header>
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-decoration">✧ ❄ ✧</div>
+
+      <p class="eyebrow">UNA NAVIDAD PARA RECORDAR</p>
+
+      <h1>
+        La magia de diciembre<br>
+        <span>comienza aquí</span>
+      </h1>
+
+      <p class="hero-description">
+        24 días, pequeños detalles y muchas razones para sonreír.
+        Hemos preparado algo especial para ti.
+      </p>
+
+      <div class="hero-date">
+        <span>🎄</span>
+        <span id="today-message">Diciembre está por comenzar</span>
+      </div>
+
+      <a href="#calendarios" class="main-button">
+        Descubrir la magia <span>↓</span>
+      </a>
+
+    </section>
+
+    <section class="calendar-section" id="calendarios">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">ELIGE TU EXPERIENCIA</p>
+
+        <h2>¿Qué puerta quieres abrir?</h2>
+
+        <p>Cada rincón guarda una historia diferente.</p>
+
+      </div>
+
+      <div class="calendar-grid">
+
+        <article class="calendar-card couple">
+
+          <div class="card-icon">❤️</div>
+
+          <span class="card-number">
+            01 · UN RINCÓN PARA DOS
+          </span>
+
+          <h3>Nuestro rincón especial</h3>
+
+          <p>
+            Pequeños recuerdos, grandes sentimientos
+            y sorpresas hechas con amor.
+          </p>
+
+          <button class="door-button" data-calendar="pareja">
+            Descubrir puerta <span>→</span>
+          </button>
+
+          <span class="card-decoration">✧</span>
+
+        </article>
+
+        <article class="calendar-card family">
+
+          <div class="card-icon">🏡</div>
+
+          <span class="card-number">
+            02 · JUNTOS ES MEJOR
+          </span>
+
+          <h3>Navidad en familia</h3>
+
+          <p>
+            Recuerdos, juegos y detalles para compartir
+            con quienes queremos.
+          </p>
+
+          <button class="door-button" data-calendar="familia">
+            Descubrir puerta <span>→</span>
+          </button>
+
+          <span class="card-decoration">❄</span>
+
+        </article>
+
+        <article class="calendar-card friends">
+
+          <div class="card-icon">🎁</div>
+
+          <span class="card-number">
+            03 · AMISTADES MÁGICAS
+          </span>
+
+          <h3>Navidad entre amigos</h3>
+
+          <p>
+            Risas, ocurrencias y sorpresas para hacer
+            más bonito diciembre.
+          </p>
+
+          <button class="door-button" data-calendar="amigos">
+            Descubrir puerta <span>→</span>
+          </button>
+
+          <span class="card-decoration">✦</span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="closing-message">
+
+      <span>✨</span>
+
+      <h2>La magia está en los pequeños detalles</h2>
+
+      <p>
+        Que cada día nos recuerde lo bonito que es compartir.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>Hecho con mucho cariño · Navidad 2026 ❤️</p>
+
+    <span>24 DÍAS DE MAGIA</span>
+
+  </footer>
+
+  <!-- Ventana del calendario -->
+
+  <div class="modal" id="calendar-modal" aria-hidden="true">
+
+    <div class="modal-content">
+
+      <button class="close-modal" id="close-modal"
+        aria-label="Cerrar">×</button>
+
+      <p class="eyebrow">TU EXPERIENCIA NAVIDEÑA</p>
+
+      <h2 id="modal-title">Nuestro calendario</h2>
+
+      <p id="modal-description">
+        24 días llenos de magia.
+      </p>
+
+      <div class="days-grid" id="days-grid"></div>
+
+      <p class="modal-note">
+        🔒 Cada día guarda una sorpresa que se descubrirá en su momento.
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- Ventana de sorpresa -->
+
+  <div class="modal" id="surprise-modal" aria-hidden="true">
+
+    <div class="modal-content surprise-content">
+
+      <button class="close-modal" id="close-surprise"
+        aria-label="Cerrar">×</button>
+
+      <span class="surprise-icon">🎄</span>
+
+      <p class="eyebrow" id="surprise-day">DÍA 1</p>
+
+      <h2 id="surprise-title">¡La magia comienza!</h2>
+
+      <p id="surprise-message">
+        Bienvenido a 24 Días de Magia.
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>
