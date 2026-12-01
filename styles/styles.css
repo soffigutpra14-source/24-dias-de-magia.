@@ -1,0 +1,523 @@
+
+/* =====================================
+   24 DÍAS DE MAGIA - ESTILOS PRINCIPALES
+   Navidad 2026
+===================================== */
+
+:root {
+  --forest: #173f35;
+  --forest-light: #285b49;
+  --red: #a93636;
+  --cream: #f8f1e5;
+  --gold: #d8b56d;
+  --blue: #a9c9d8;
+  --text: #304238;
+  --white: #fffdf8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* BARRA SUPERIOR */
+
+.topbar {
+  min-height: 72px;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--forest);
+  color: var(--white);
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  color: white;
+  text-decoration: none;
+}
+
+.brand-icon {
+  color: var(--gold);
+  margin-right: 7px;
+}
+
+.year-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+}
+
+/* PORTADA PRINCIPAL */
+
+.hero {
+  min-height: 590px;
+  padding: 100px 20px 90px;
+  text-align: center;
+  color: var(--white);
+  background:
+    radial-gradient(ellipse at 50% 15%, #47745a 0%, transparent 55%),
+    linear-gradient(145deg, #173f35, #102c28);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "✦";
+  position: absolute;
+  color: var(--gold);
+  opacity: .5;
+  font-size: 90px;
+}
+
+.hero::before {
+  left: 8%;
+  top: 25%;
+}
+
+.hero::after {
+  right: 9%;
+  bottom: 20%;
+  font-size: 65px;
+}
+
+.hero-decoration {
+  color: var(--gold);
+  font-size: 25px;
+  letter-spacing: 18px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 540px;
+  margin: 0 auto;
+  line-height: 1.8;
+  color: #e5e9df;
+  font-size: 15px;
+}
+
+.hero-date {
+  margin: 30px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #f5dfb3;
+  font-size: 13px;
+}
+
+.main-button {
+  display: inline-flex;
+  gap: 18px;
+  align-items: center;
+  background: var(--gold);
+  color: var(--forest);
+  padding: 15px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.main-button:hover {
+  transform: translateY(-4px);
+  background: #f1d99f;
+}
+
+/* SECCIÓN DE CALENDARIOS */
+
+.calendar-section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 95px 25px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-heading .eyebrow {
+  color: var(--red);
+}
+
+.section-heading h2,
+.closing-message h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 5vw, 42px);
+  color: var(--forest);
+  margin-bottom: 13px;
+}
+
+.section-heading p:last-child {
+  color: #758176;
+  font-size: 14px;
+}
+
+/* TARJETAS */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.calendar-card {
+  padding: 32px 27px;
+  min-height: 300px;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: .3s;
+  border: 1px solid rgba(0,0,0,.05);
+}
+
+.calendar-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(30, 55, 40, .12);
+}
+
+.couple {
+  background: #f1dfdc;
+}
+
+.family {
+  background: #e2eadf;
+}
+
+.friends {
+  background: #f3e8d1;
+}
+
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 22px;
+}
+
+.card-number {
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #786e5e;
+  margin-bottom: 12px;
+}
+
+.calendar-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  color: var(--forest);
+  margin-bottom: 12px;
+}
+
+.calendar-card p {
+  color: #667269;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.door-button {
+  border: none;
+  border-bottom: 1px solid var(--forest);
+  background: transparent;
+  padding: 8px 0;
+  color: var(--forest);
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.door-button span {
+  margin-left: 10px;
+}
+
+.card-decoration {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 45px;
+  opacity: .2;
+  color: var(--forest);
+}
+
+/* MENSAJE FINAL */
+
+.closing-message {
+  text-align: center;
+  padding: 65px 20px 85px;
+  background: #ede4d4;
+}
+
+.closing-message > span {
+  font-size: 32px;
+}
+
+.closing-message h2 {
+  font-size: 29px;
+  margin-top: 15px;
+}
+
+.closing-message p {
+  color: #788176;
+  font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+  padding: 30px 20px;
+  background: var(--forest);
+  color: #e4e9df;
+  text-align: center;
+  font-size: 12px;
+}
+
+footer span {
+  display: block;
+  margin-top: 10px;
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 9px;
+}
+
+/* VENTANAS EMERGENTES */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(10, 30, 24, .82);
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-content {
+  background: var(--white);
+  border-radius: 22px;
+  width: min(100%, 590px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 38px 30px;
+  text-align: center;
+  position: relative;
+  animation: appear .35s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-content h2 {
+  font-family: "Playfair Display", serif;
+  color: var(--forest);
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.modal-content > p:not(.eyebrow) {
+  font-size: 13px;
+  color: #788176;
+  line-height: 1.7;
+}
+
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 30px;
+  color: var(--forest);
+  cursor: pointer;
+}
+
+/* CASILLAS */
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.day-card {
+  aspect-ratio: 1;
+  border: 1px solid #e9dfca;
+  border-radius: 12px;
+  background: #f3ead9;
+  color: var(--forest);
+  font-size: 19px;
+  font-family: "Playfair Display", serif;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.day-card:not(:disabled):hover {
+  transform: scale(1.07);
+  background: #e5d2a7;
+}
+
+.day-card:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.day-card.available {
+  background: var(--forest);
+  color: white;
+}
+
+.modal-note {
+  font-size: 11px !important;
+}
+
+/* VENTANA DE SORPRESA */
+
+.surprise-content {
+  padding-top: 55px;
+}
+
+.surprise-icon {
+  font-size: 55px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.surprise-content h2 {
+  margin-bottom: 18px;
+}
+
+/* NIEVE ANIMADA */
+
+.snow {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  opacity: .25;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 80px 120px, white, transparent),
+    radial-gradient(3px 3px at 150px 80px, white, transparent);
+  background-size: 200px 200px;
+  animation: snow-fall 12s linear infinite;
+}
+
+@keyframes snow-fall {
+  from {
+    background-position: 0 -200px;
+  }
+
+  to {
+    background-position: 0 400px;
+  }
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 850px) {
+
+  .calendar-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: auto;
+  }
+
+  .calendar-card {
+    min-height: 260px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .topbar {
+    padding: 15px 18px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .year-label {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .hero {
+    padding: 85px 22px;
+  }
+
+  .calendar-section {
+    padding: 65px 18px;
+  }
+
+  .modal-content {
+    padding: 38px 18px;
+  }
+
+  .days-grid {
+    gap: 8px;
+  }
+
+  .day-card {
+    border-radius: 9px;
+    font-size: 16px;
+  }
+
+}
